@@ -1,6 +1,6 @@
-Grayson Johnsen | Data Science Portfolio
+# Grayson Johnsen - Data Science Portfolio
 
-About Me
+## About Me
 
 Hello, my name is Grayson Johnsen, and I am a first-year computer science student at Oregon State University interested in data science and machine learning. I’m building up a foundation in programming and mathematics while learning how data can help people understand problems and make informed decisions.
 
@@ -8,7 +8,7 @@ My interests align well with my internship with the BIG Team at Siemens EDA. Dur
 
 I want to build on my experience by learning how to work with different types of datasets, practice asking useful questions, and communicate results clearly to all. My customer service and volunteer experiences also taught me how to clarify requests and explain information to different audiences in different ways. As I develop my Python and data analysis skills, I’m interested in combining those communication habits with technical work that produces understandable, useful results.
 
-Skills
+## Skills
 
 - Bash scripting and automation: Developed a script to archive older Grid software releases at Siemens EDA, laying the foundation for automating repeatable workflows.
 - Python development: Developing my skills; ported a Bash script to Python with Copilot assistance and am building toward data analysis work.
@@ -17,7 +17,7 @@ Skills
 - Task tracking: Used Jira to track engineering tasks, supporting organized progress on technical assignments.
 - Communication and teamwork: Clarified customer requests and coordinated with coworkers; useful for understanding questions and explaining results to others.
 
-Data Science Career Goals
+## Data Science Career Goals
 
 My current career goal is to first build toward a data science or machine learning internship where I can contribute to practical analysis while continuing to learn from experienced teammates. As a first-year computer science student, my main priority is developing the programming, mathematics, and analytical foundations that will prepare me for that work.
 
@@ -25,11 +25,11 @@ My Siemens EDA internship introduced me to solving engineering problems through 
 
 Over the next year, I hope to strengthen my Python skills and practice many different forms of data cleaning, exploratory analysis, and visualization. A concrete milestone I may have for the future is to complete a small analysis using a public dataset, then document the question and methods, and lastly publish the code and findings in my portfolio. I also want to become more comfortable explaining limitations and uncertainty. Building that habit early will help me present results responsibly as I move toward more advanced coursework and future internship opportunities.
 
-Projects in Progress
+## Projects in Progress
 
 My data science project portfolio is still in development. In the near future, I plan to incorporate a small analysis of a public dataset with a clear question, documented methods, visualizations, and a discussion of limitations. I will add the repository and findings here when the work is ready to share.
 
-Contacts
+## Contacts
 
 Find me on GitHub: https://github.com/trulygray
 
