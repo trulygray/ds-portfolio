@@ -10,12 +10,12 @@ I want to build on my experience by learning how to work with different types of
 
 Skills
 
-- **Bash scripting and automation: ** Developed a script to archive older Grid software releases at Siemens EDA, laying the foundation for automating repeatable workflows.
-- **Python development: ** Developing my skills; ported a Bash script to Python with Copilot assistance and am building toward data analysis work.
-- **Linux command line: ** Used command-line tools and virtual machines for engineering assignments, building familiarity with technical computing environments.
-- **Technical documentation: ** Organized and updated documentation in Confluence, which is relevant to explaining methods and making analytical work understandable.
-- **Task tracking: ** Used Jira to track engineering tasks, supporting organized progress on technical assignments.
-- **Communication and teamwork: ** Clarified customer requests and coordinated with coworkers; useful for understanding questions and explaining results to others.
+- Bash scripting and automation: Developed a script to archive older Grid software releases at Siemens EDA, laying the foundation for automating repeatable workflows.
+- Python development: Developing my skills; ported a Bash script to Python with Copilot assistance and am building toward data analysis work.
+- Linux command line: Used command-line tools and virtual machines for engineering assignments, building familiarity with technical computing environments.
+- Technical documentation: Organized and updated documentation in Confluence, which is relevant to explaining methods and making analytical work understandable.
+- Task tracking: Used Jira to track engineering tasks, supporting organized progress on technical assignments.
+- Communication and teamwork: Clarified customer requests and coordinated with coworkers; useful for understanding questions and explaining results to others.
 
 Data Science Career Goals
 
@@ -31,5 +31,6 @@ My data science project portfolio is still in development. In the near future, I
 
 Contacts
 
-Find me on GitHub: 
-LinkedIn: 
+Find me on GitHub: https://github.com/trulygray
+
+LinkedIn: https://www.linkedin.com/in/grayson-johnsen-040758434/
