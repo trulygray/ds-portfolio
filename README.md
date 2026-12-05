@@ -19,7 +19,7 @@ I want to build on my experience by learning how to work with different types of
 
 ## Data Science Career Goals
 
-My current career goal is to first build toward a data science or machine learning internship where I can contribute to practical analysis while continuing to learn from experienced teammates. As a first-year computer science student, my main priority is developing the programming, mathematics, and analytical foundations that will prepare me for that work.
+My current career goal is to earn a machine learning internship at a technology company by the summer of 2029. As a first-year computer science student, my main priority is developing the programming, mathematics, and analytical foundations that will prepare me for that work.
 
 My Siemens EDA internship introduced me to solving engineering problems through automation. I want to build on that experience by moving from writing scripts for recurring tasks to using data to investigate questions and support decisions. This goal truly matters to me because I enjoy turning a problem into a set of manageable steps, and I want to understand both how a solution works and whether it answers the original question. One habit I learned from automation was breaking a task down into steps and checking my output. I could apply that habit to data analysis by checking for missing values before I make a graph and comparing the graph with the original data to make sure it shows what I intended.
 
@@ -28,6 +28,10 @@ Over the next year, I hope to strengthen my Python skills and practice many diff
 ## Projects in Progress
 
 My data science project portfolio is still in development. In the near future, I plan to incorporate a small analysis of a public dataset with a clear question, documented methods, visualizations, and a discussion of limitations. I will add the repository and findings here when the work is ready to share.
+
+## Resume
+
+[View my resume (PDF)](./Copy%20of%20Grayson%20Johnsen%20Resume%202026.pdf)
 
 ## Contacts
 
